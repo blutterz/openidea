@@ -7749,7 +7749,6 @@
   "Remote Server": "Remote Server",
   "Remotes on {name}": "Remotes on {name}",
   "Remove the phone’s public key on the host to revoke SSH access.": "Remove the phone’s public key on the host to revoke SSH access.",
-  "Remove the saved connection, projects, pins and Inbox items from this phone. Files on the host won’t be deleted.": "Remove the saved connection, projects, pins and Inbox items from this phone. Files on the host won’t be deleted.",
   "Remove this phone in Mobile Pairing on the desktop to revoke access.": "Remove this phone in Mobile Pairing on the desktop to revoke access.",
   "Resume Banners": "Resume Banners",
   "Resume {name} on {location}": "Resume {name} on {location}",
@@ -7901,5 +7900,6 @@
   "1 run": "1 run",
   "{runCountDisplay} runs": "{runCountDisplay} runs",
   "Resize inspector": "Resize inspector",
-  "Found node_modules in an ancestor directory outside this project ({path}). TypeScript's language server indexes ancestor node_modules, which can cause high memory usage and unrelated auto-imports. Move or remove it if it is not needed, then restart the language server.": "Found node_modules in an ancestor directory outside this project ({path}). TypeScript's language server indexes ancestor node_modules, which can cause high memory usage and unrelated auto-imports. Move or remove it if it is not needed, then restart the language server."
+  "Found node_modules in an ancestor directory outside this project ({path}). TypeScript's language server indexes ancestor node_modules, which can cause high memory usage and unrelated auto-imports. Move or remove it if it is not needed, then restart the language server.": "Found node_modules in an ancestor directory outside this project ({path}). TypeScript's language server indexes ancestor node_modules, which can cause high memory usage and unrelated auto-imports. Move or remove it if it is not needed, then restart the language server.",
+  "Remove the saved connection, projects and pins from this phone. Files on the host won’t be deleted.": "Remove the saved connection, projects and pins from this phone. Files on the host won’t be deleted."
 }
